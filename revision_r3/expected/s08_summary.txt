@@ -1,0 +1,80 @@
+==========================================================================
+BGS/DPHE NATIONAL HYDROCHEMICAL SURVEY  (n = 3,534 wells, 1998-2000)
+==========================================================================
+  censored: As 1105 (31%), P 996 (28%), Fe 14
+
+-- TEST 1  national correlate ranking (Spearman rho with As)
+   manuscript (BWDB 2020-21): PO4 0.343 | HCO3 0.305 | Fe 0.284
+     P    rho = +0.664   p = 0
+     Fe   rho = +0.580   p = 2.01e-316
+     Mn   rho = +0.078   p = 3.25e-06
+
+   sensitivity of As-P to the censoring treatment (As censored 1105, P censored 996, both 641)
+     drop    rho = +0.510  n =  2071   uncensored pairs only, drops the informative low-low block
+     half    rho = +0.696  n =  3530   substitute DL/2, invents ordering among ties
+     dl      rho = +0.694  n =  3530   substitute DL
+     recens  rho = +0.664  n =  3534   recensor to the highest DL (used above)
+
+-- TEST 2  deposit-type partition (USGS OFR 97-470H, the manuscript's own layer)
+   deposit type resolved for 3391 of 3534 wells; 3391 also have arsenic
+   unit                       n  >10 ug/L   med As  med PO4
+     Chandina alluvium        187     67.9%   111.00     2.76
+     Deltaic silt             426     66.4%    46.40     1.23
+     Deltaic sand              62     66.1%    39.65     0.92
+     Marsh clay and peat      327     53.8%    13.00     1.84
+     Alluvial silt + clay     470     49.8%    10.00     1.53
+     Tidal deltaic            312     48.1%     7.80     2.76
+     Alluvial silt            604     43.4%     3.00     0.61
+     Alluvial sand             97     43.3%     3.00     0.31
+     Beach / dune sand         21     38.1%     9.60     2.15
+     Valley alluvium           79     31.6%     3.00     0.92
+     Young gravelly sand      318     29.2%     3.00     0.61
+     Estuarine                 62     11.3%     3.00     0.61
+     Dihing / Dupi Tila        39     10.3%     3.00     0.31
+     Old gravelly sand        108      3.7%     3.00     0.31
+     Barind residuum          198      0.0%     3.00     0.31
+     Madhupur residuum         79      0.0%     3.00     0.31
+
+   deposit type : Kruskal-Wallis H = 617.9  eps^2 = 0.179  (p = 5.5e-122)
+   depth class  : Kruskal-Wallis H = 206.2  eps^2 = 0.060  (p = 2e-44)
+   ratio        : 3.0x        manuscript: 238.2 / 16.1, eps^2 0.135 / 0.008, 17.1x
+
+-- TEST 3  Holocene deltaic vs Pleistocene terrace and older
+   As (ug/L)    Holocene   27.25 (n=1314)   Pleistocene   3.00 (n=424)   p = 7e-92
+   PO4 (mg/L)   Holocene    1.84 (n=1314)   Pleistocene   0.31 (n=424)   p = 3.6e-105
+   WHO exceedance   Holocene 59.1%   Pleistocene 1.9%
+   manuscript: As 8.14 vs 0.60, exceedance 46.4% vs 3.8%, PO4 1.249 vs 0.553
+
+-- TEST 4  does the phosphate partition survive inside each depth class
+   Shallow <30 m       PO4   3.37 vs  0.31   n  397/231   p = 1.4e-66
+   Inter. 30-80 m      PO4   1.23 vs  0.31   n  609/176   p = 7.3e-40
+   Med-Deep 80-150 m   n too small (Hol 106, Pleist 7)
+   Deep >150 m         PO4   1.23 vs  0.31   n  202/ 10   p = 0.034
+
+-- TEST 5  depth-stratified partial correlations with log(As)
+   manuscript As-PO4 partial rho by class: 0.359, 0.286, 0.160, 0.071
+   Shallow <30 m       As-P|Fe +0.603   As-Fe|P +0.197   n = 1467
+   Inter. 30-80 m      As-P|Fe +0.508   As-Fe|P +0.297   n = 1530
+   Med-Deep 80-150 m   As-P|Fe +0.519   As-Fe|P +0.036   n = 210
+   Deep >150 m         As-P|Fe +0.192   As-Fe|P +0.215   n = 327
+
+==========================================================================
+BGS/DPHE SPECIAL STUDY AREAS  (n = 271, Nawabganj / Faridpur / Lakshmipur)
+==========================================================================
+  censored: As 92, P 96, DOC 0 of 271
+
+-- TEST 6  the three leading correlates, with HCO3 available
+     As-P     rho = +0.609   p = 6.69e-29   n = 271
+     As-HCO3  rho = +0.205   p = 0.000676   n = 271
+     As-Fe    rho = +0.459   p = 1.68e-15   n = 271
+     As-Mn    rho = +0.300   p = 4.76e-07   n = 271
+     As-DOC   rho = +0.404   p = 4.48e-12   n = 271
+
+-- TEST 7  what DOC is actually attached to
+     DOC-P     rho = +0.470   p = 2.9e-16   n = 271
+     DOC-As    rho = +0.404   p = 4.48e-12   n = 271
+     DOC-Fe    rho = +0.304   p = 3.33e-07   n = 271
+     DOC-HCO3  rho = +0.090   p = 0.141   n = 271
+
+   As-P Spearman        +0.609
+   As-P controlling DOC +0.519   (n = 271)

@@ -36,6 +36,7 @@ embeddings/
 figures/
   make_figures.py      # Scripts to reproduce all manuscript figures
 revision_r2/           # Analyses for the revised manuscript (see revision_r2/README.md)
+revision_r3/           # Second revision, current version (see revision_r3/README.md)
 ```
 
 **Revised manuscript.** The analyses added or recomputed in the major revision
@@ -43,6 +44,10 @@ revision_r2/           # Analyses for the revised manuscript (see revision_r2/RE
 BWDB station identifier and supersede the corresponding parts of `src/`. The
 phosphate-to-iron crossover depth reported by `src/h2_depth/mechanism_shift.py`
 has been withdrawn.
+
+The second revision is in [`revision_r3/`](revision_r3/README.md). It updates the
+well matching (914 wells, 893 sampled in both campaigns) and the comparison with the
+DPHE/BGS survey, and takes precedence over `revision_r2/` where the two differ.
 
 ## Data Availability
 

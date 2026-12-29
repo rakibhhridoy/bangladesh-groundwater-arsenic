@@ -1,0 +1,16 @@
+wet_id,dry_id,district,depth_wet,depth_dry,offset_m,candidates
+CDUM2LW-,CDUM2LW-1,Chandpur,80.0,80.0,0.0,1
+CDUM2LW-,CDUM2LW-2,Chandpur,98.0,98.0,0.0,1
+CDUM2LW-,CDUM2LW-3,Chandpur,88.0,88.0,0.0,1
+CDUM2LW-,CDUM2LW-4,Chandpur,85.0,85.0,0.0,1
+CDUM2LW-,CDUM2LW-5,Chandpur,98.0,98.0,0.0,1
+RA-39,RA-39 (RA-57),Gaibandha,27.74,30.13,0.0,1
+KHKHPZ-1,KHKHPZ-1/1,Khulna,18.3,18.3,0.0,1
+RA-38,Ra-38,Kurigram,23.74,23.74,0.0,1
+RA-71/B,Ra-71/B,Kurigram,20.73,20.73,0.0,1
+LKLKPZ-4,LKLKPZ-3,Laksmipur,302.0,302.0,0.0,1
+D-64/A,D-64,Munshiganj,20.73,20.73,0.0,1
+RA-29/B,RA-29/B (68/A),Nilphamari,13.25,13.25,0.0,1
+DI-31,DI-31 (DI-32),Panchagarh,20.73,20.73,0.0,1
+RJPULW-10B,RJPULW -10B,Rajshahi,27.44,27.44,0.0,1
+S-83,S-83(S-106),Sunamganj,44.53,44.53,0.0,1

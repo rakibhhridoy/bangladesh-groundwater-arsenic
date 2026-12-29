@@ -1,0 +1,27 @@
+rows 1807 1807 seasons {'Dry': 906, 'Wet': 901}
+[1] single 21 {'Shallow': {'Dry': 3, 'Wet': 3}, 'Intermediate': {'Dry': 1, 'Wet': 2}, 'Medium-Deep': {'Dry': 4, 'Wet': 2}, 'Deep': {'Dry': 5, 'Wet': 1}}
+[2] paired 893 ['Dry', 'Wet'] median 2.3027 6.32882 mean 23.8 21.8 higher Wet 62.9 higher Dry 37.1 wilcoxon 7.76866263523771e-14 rho 0.455
+   test-retest PO43- 893 0.329
+   test-retest Fe2+ 893 0.383
+   test-retest NO3- 893 0.223
+[3] in 17 units: samples 1662 wells 845
+   wells with >1 deposit type (of the 17) 26 any GLG 36
+[4] all    Hol       samples  740 exc  46.4 med As 8.14 PO4 1.249 | wells 370 exc  50.8 med 10.94 PO4 1.55
+[4] all    Alluvial  samples  510 exc  31.2 med As 4.66 PO4 0.860 | wells 255 exc  32.5 med 5.07 PO4 0.98
+[4] all    Other17   samples  230 exc  16.5 med As 2.18 PO4 1.078 | wells 120 exc  19.2 med 2.87 PO4 1.14
+[4] all    Ple       samples  182 exc   3.8 med As 0.60 PO4 0.553 | wells  92 exc   2.2 med 1.13 PO4 0.58
+     well-level Hol vs Alluvial: As p=4.5e-06 PO4 p=2.8e-06
+     well-level Alluvial vs Ple: As p=5.5e-17 PO4 p=1.6e-07
+[4] <50 m  Hol       samples  251 exc  58.2 med As 16.01 PO4 1.553 | wells 125 exc  64.8 med 20.88 PO4 1.88
+[4] <50 m  Alluvial  samples  291 exc  41.6 med As 6.62 PO4 0.809 | wells 146 exc  45.9 med 8.07 PO4 0.91
+[4] <50 m  Other17   samples   69 exc  30.4 med As 3.41 PO4 1.060 | wells  35 exc  37.1 med 6.43 PO4 1.19
+[4] <50 m  Ple       samples  101 exc   3.0 med As 0.29 PO4 0.398 | wells  51 exc   2.0 med 0.64 PO4 0.41
+     well-level Hol vs Alluvial: As p=0.00071 PO4 p=2.1e-06
+     well-level Alluvial vs Ple: As p=4.8e-12 PO4 p=2.2e-07
+[4] >=150  Hol       samples  168 exc  34.5 med As 6.23 PO4 1.030 | wells  87 exc  40.2 med 7.31 PO4 1.25
+[4] >=150  Alluvial  samples   74 exc  12.2 med As 3.74 PO4 0.925 | wells  38 exc  10.5 med 4.59 PO4 1.06
+[4] >=150  Other17   samples   67 exc   7.5 med As 2.05 PO4 1.060 | wells  36 exc   5.6 med 3.32 PO4 1.11
+[4] >=150  Ple       samples   37 exc   2.7 med As 0.91 PO4 0.670 | wells  19 exc   0.0 med 1.68 PO4 0.69
+     well-level Hol vs Alluvial: As p=0.0081 PO4 p=0.28
+     well-level Alluvial vs Ple: As p=0.00014 PO4 p=0.11
+[5] strata 25 higher wet 22 equal 1

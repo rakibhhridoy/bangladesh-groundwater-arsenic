@@ -1,0 +1,93 @@
+polygon coverage: seventeen units 1662 water 73 lake 20 unclassified U 8 other minor units 42 6
+wells spanning age groups, dropped at well level: 10
+
+[1] well medians: Hol 368 wells 50.8% med As 10.94 P 1.51 | Pleist 92 2.2% med As 1.13 P 0.58 | MWU As p=5.0e-28 P p=1.8e-17
+  Shallow: Hol 43 62.8% Pl 34 2.9% | As p=1.3e-10 PO4 p=7.4e-08
+  Intermediate: Hol 106 64.2% Pl 29 3.4% | As p=8.2e-11 PO4 p=9.7e-06
+  Medium-Deep: Hol 133 42.9% Pl 10 0.0% | As p=3.5e-03 PO4 p=1.2e-02
+  Deep: Hol 86 40.7% Pl 19 0.0% | As p=5.5e-07 PO4 p=1.8e-03
+  MH OR 29.5 CI [10.1 86.2] homogeneity p 0.96
+  <30 m Hol 43 62.8% Pl 34 2.9% As p=1.3e-10 PO4 p=7.4e-08
+  <50 m Hol 122 65.6% Pl 51 2.0% As p=1.0e-19 PO4 p=4.6e-14
+  <70 m Hol 141 64.5% Pl 57 3.5% As p=1.7e-20 PO4 p=1.9e-13
+  deposit As H=189.3 p=3.1e-32 eps2=0.216 k=16 | PO4 H=112.2 p=6.0e-17 eps2=0.121 k=16
+  depth class As, all wells H=10.5 p=1.4e-02 eps2=0.008 k=4
+
+[2] matched pairs
+  samples: 178 pairs of 182 Pleist | distinct wells Pl 92 Hol 114 | Hol 43.8% Pl 3.9% | Wilcoxon p=3.8e-17 | median depth 41/41 median |dz| 0.33 max 5.00 | unmatched depths [134.0, 134.0, 258.0, 258.0]
+  wells: 90 pairs of 92 Pleist | distinct wells Pl 90 Hol 90 | Hol 52.2% Pl 2.2% | Wilcoxon p=1.7e-12 | median depth 41/41 median |dz| 0.35 max 4.00 | unmatched depths [134.0, 258.0]
+
+[3] iron partial correlation with cluster bootstrap CIs (1000)
+  group            dc    n  wells     fe  fe_lo  fe_hi    po4  po4_lo  po4_hi
+0   All       Shallow  403    208  0.162  0.055  0.269  0.380   0.279   0.476
+1   All  Intermediate  545    279  0.137  0.042  0.222  0.319   0.227   0.401
+2   All   Medium-Deep  483    247  0.216  0.122  0.300  0.204   0.106   0.293
+3   All          Deep  374    194  0.129  0.023  0.230  0.069  -0.038   0.181
+4   Hol       Shallow   90     49  0.195 -0.057  0.425  0.463   0.279   0.613
+5   Hol  Intermediate  216    111  0.189  0.031  0.331  0.298   0.149   0.441
+6   Hol   Medium-Deep  266    136  0.310  0.203  0.407  0.223   0.091   0.336
+7   Hol          Deep  168     87  0.128 -0.023  0.271  0.144  -0.020   0.286
+
+[4] well-median correlations
+  All n=913 {'PO43-': 0.491, 'Fe2+': 0.287, 'HCO3-': 0.342} As-P|Fe 0.425
+  Shallow n=205 {'PO43-': 0.559, 'Fe2+': 0.351, 'HCO3-': 0.323} As-P|Fe 0.467
+  Intermediate n=272 {'PO43-': 0.543, 'Fe2+': 0.277, 'HCO3-': 0.381} As-P|Fe 0.488
+  Medium-Deep n=243 {'PO43-': 0.463, 'Fe2+': 0.27, 'HCO3-': 0.301} As-P|Fe 0.413
+  Deep n=193 {'PO43-': 0.304, 'Fe2+': 0.142, 'HCO3-': 0.374} As-P|Fe 0.275
+
+[5] Moran's I, 8 nearest neighbours, corrected coordinates
+  Shallow I=0.145 p=0.001
+  Intermediate I=0.384 p=0.001
+  Medium-Deep I=0.242 p=0.001
+  Deep I=0.095 p=0.001
+
+[6] mapped physiographic units
+                                  n  mean  median    ex
+physio                                                 
+Tippera Surface                  80  55.0     8.6  45.0
+Ganges (Active)                 231  54.0    18.3  58.9
+Meghna Flood Plain               66  28.2     5.3  30.3
+Delta (Tidal)                   500  24.3     5.7  37.4
+Meghalaya Foothills               6  24.3     5.1  33.3
+Ganges (Inactive)                85  20.1     5.2  35.3
+Sylhet Depression                48  19.4     4.6  37.5
+Ganges Flood Plain              116  17.7     3.8  35.3
+Brahmaputra-Jamuna Flood Plain  107  16.0     3.8  33.6
+Tista Fan (Active)               68  10.0     4.6  29.4
+Acrai Flood Plain                31   9.4     4.3  29.0
+Old Brahmaputra Flood Plain      83   7.7     3.2  19.3
+Chittagong Hill Tracts          104   4.6     1.5  10.6
+Tista Fan (Inactive)             42   4.1     1.0   7.1
+Barind Tract                     74   2.6     0.4   5.4
+Sylhet Foothills                 13   1.7     0.1   0.0
+Coastal Plain                    35   1.4     0.1   0.0
+Madhupur Tract                   46   1.2     0.7   0.0
+  strata >=10 per campaign 25 wet higher 22 equal 1
+                                nD    nW    eD    eW
+physio          dc                                  
+Delta (Tidal)   Shallow       23.0  22.0  52.2  63.6
+Tippera Surface Intermediate  13.0  13.0  53.8  76.9
+Ganges (Active) Intermediate  41.0  41.0  68.3  78.0
+
+[7] CBE exclusion by mapped unit
+                                size  sum   mean
+physio                                          
+Meghalaya Foothills                6    0  0.000
+Ganges (Inactive)                 85    9  0.106
+Ganges Flood Plain               116   14  0.121
+Acrai Flood Plain                 31    4  0.129
+Sylhet Foothills                  13    2  0.154
+Ganges (Active)                  231   42  0.182
+Tista Fan (Active)                68   13  0.191
+Old Brahmaputra Flood Plain       83   18  0.217
+Brahmaputra-Jamuna Flood Plain   107   24  0.224
+Tippera Surface                   80   18  0.225
+Delta (Tidal)                    500  122  0.244
+Sylhet Depression                 48   12  0.250
+Barind Tract                      74   19  0.257
+Meghna Flood Plain                66   17  0.258
+Chittagong Hill Tracts           104   29  0.279
+Tista Fan (Inactive)              42   13  0.310
+Madhupur Tract                    46   18  0.391
+Coastal Plain                     35   16  0.457
+chi2 p 0.0002108227758840445

@@ -1,0 +1,19 @@
+[E] physiographic zone: As-PO4|Fe and As-Fe|PO4, shallow (<80 m) vs deep (>=80 m)
+  Acrai Flood Plain            insufficient (n<80m=23, n>=80m=8)
+  Barind Tract                 insufficient (n<80m=68, n>=80m=6)
+  Brahmaputra-Jamuna Flood Plain <80m n= 71 PO4 +0.51 Fe +0.07 (PO4) | >=80m n= 36 PO4 +0.43 Fe -0.06 (PO4)  shift=no
+  Chittagong Hill Tracts       <80m n= 53 PO4 +0.16 Fe -0.24 (PO4) | >=80m n= 51 PO4 -0.23 Fe +0.16 (Fe)  shift=yes
+  Coastal Plain                insufficient (n<80m=8, n>=80m=27)
+  Delta (Tidal)                <80m n=164 PO4 +0.14 Fe +0.13 (PO4) | >=80m n=336 PO4 +0.11 Fe +0.20 (Fe)  shift=yes
+  Ganges (Active)              <80m n=118 PO4 +0.54 Fe +0.19 (PO4) | >=80m n=113 PO4 +0.34 Fe +0.23 (PO4)  shift=no
+  Ganges (Inactive)            <80m n= 32 PO4 +0.66 Fe -0.05 (PO4) | >=80m n= 53 PO4 +0.50 Fe +0.33 (PO4)  shift=no
+  Ganges Flood Plain           insufficient (n<80m=108, n>=80m=8)
+  Madhupur Tract               <80m n= 25 PO4 -0.16 Fe +0.09 (Fe) | >=80m n= 21 PO4 -0.60 Fe +0.50 (Fe)  shift=no
+  Meghalaya Foothills          insufficient (n<80m=6, n>=80m=0)
+  Meghna Flood Plain           <80m n= 26 PO4 -0.05 Fe +0.32 (Fe) | >=80m n= 40 PO4 +0.04 Fe +0.17 (Fe)  shift=no
+  Old Brahmaputra Flood Plain  <80m n= 43 PO4 +0.25 Fe +0.42 (Fe) | >=80m n= 40 PO4 +0.21 Fe +0.25 (Fe)  shift=no
+  Sylhet Depression            insufficient (n<80m=32, n>=80m=16)
+  Sylhet Foothills             insufficient (n<80m=9, n>=80m=4)
+  Tippera Surface              <80m n= 40 PO4 -0.01 Fe +0.39 (Fe) | >=80m n= 40 PO4 -0.47 Fe +0.03 (Fe)  shift=no
+  Tista Fan (Active)           <80m n= 46 PO4 +0.45 Fe -0.18 (PO4) | >=80m n= 22 PO4 +0.08 Fe +0.23 (Fe)  shift=yes
+  Tista Fan (Inactive)         insufficient (n<80m=34, n>=80m=8)
